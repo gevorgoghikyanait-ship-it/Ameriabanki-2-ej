@@ -1,6 +1,7 @@
 import Header from "./Header";
 import Hero from "./Hero";
 import Services from "./Services";
+import AdvisoryCards from "./AdvisoryCards";
 
 function App() {
   return (
@@ -8,6 +9,7 @@ function App() {
       <Header />
       <Hero />
       <Services />
+      <AdvisoryCards />
     </>
   );
 }
