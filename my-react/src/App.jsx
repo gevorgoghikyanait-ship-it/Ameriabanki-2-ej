@@ -3,6 +3,7 @@ import Hero from "./Hero";
 import Services from "./Services";
 import AdvisoryCards from "./AdvisoryCards";
 import IssuanceBanner from "./IssuanceBanner";
+import MyInvestSection from "./MyInvestSection";
 
 function App() {
   return (
@@ -11,7 +12,8 @@ function App() {
       <Hero />
       <Services />
       <AdvisoryCards />
-      <IssuanceBanner/>
+      <IssuanceBanner />
+      <MyInvestSection />
     </>
   );
 }

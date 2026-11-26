@@ -1,0 +1,100 @@
+.myinvest-section {
+  width: 100%;
+  background: linear-gradient(180deg, #f5f7f9 0%, #e9edf2 100%);
+  overflow: hidden;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.myinvest-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 410px;
+  gap: 32px;
+}
+
+.myinvest-content {
+  max-width: 540px;
+  padding: 44px 0;
+}
+
+.myinvest-title {
+  margin: 0 0 16px 0;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.22;
+  color: #1e2328;
+}
+
+.myinvest-description {
+  margin: 0 0 28px 0;
+  font-size: 14.5px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: #495057;
+}
+
+.myinvest-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 26px;
+  border-radius: 22px;
+  background-color: #82c441;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 600;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.myinvest-btn:hover {
+  background-color: #6ab92e;
+  transform: translateY(-1px);
+}
+
+.myinvest-image-wrapper {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  align-self: flex-end;
+  flex-shrink: 0;
+}
+
+.myinvest-image {
+  display: block;
+  max-height: 390px;
+  width: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 860px) {
+  .myinvest-container {
+    flex-direction: column;
+    text-align: center;
+    min-height: auto;
+    padding-top: 32px;
+  }
+
+  .myinvest-content {
+    padding: 0 0 16px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .myinvest-title {
+    font-size: 28px;
+  }
+
+  .myinvest-image-wrapper {
+    align-self: center;
+  }
+
+  .myinvest-image {
+    max-height: 290px;
+  }
+}
