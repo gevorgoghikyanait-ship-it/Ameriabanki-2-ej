@@ -4,6 +4,7 @@ import Services from "./Services";
 import AdvisoryCards from "./AdvisoryCards";
 import IssuanceBanner from "./IssuanceBanner";
 import MyInvestSection from "./MyInvestSection";
+import Footer from "./Footer";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
       <AdvisoryCards />
       <IssuanceBanner />
       <MyInvestSection />
+      <Footer />
     </>
   );
 }
